@@ -1,1 +1,14 @@
 /*  your css code here. If applicable */
+.block-heading h2, .product h5 {
+  color: #3b99e0;
+}
+
+.summary {
+  border-top: 2px solid #5ea4f3;
+  background-color: #f7fbff;
+}
+
+.summary .btn {
+  background-color: #3b99e0;
+  border-color: #3b99e0;
+}
